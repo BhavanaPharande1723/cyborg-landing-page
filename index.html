@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CYBORG-X | Future Technology</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050816;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:#050816;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo-box{
+padding:10px 18px;
+border:2px solid #00e5ff;
+border-radius:8px;
+color:#00e5ff;
+font-weight:bold;
+letter-spacing:3px;
+}
+
+nav{
+display:flex;
+gap:20px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+position:relative;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+overflow:hidden;
+}
+.hero-image{
+    width:300px;
+    max-width:90%;
+    margin-bottom:25px;
+
+    filter:
+      drop-shadow(0 0 15px #8b5cf6)
+      drop-shadow(0 0 30px #8b5cf6);
+
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+@media(max-width:768px){
+
+.hero-image{
+width:220px;
+}
+
+}
+
+.bg-video{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+z-index:-1;
+}
+
+.hero-content{
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#00e5ff;
+text-shadow:0 0 20px #00e5ff;
+}
+
+.hero p{
+margin:20px auto;
+max-width:700px;
+}
+
+.btn{
+padding:14px 28px;
+border:none;
+border-radius:30px;
+background:#00e5ff;
+cursor:pointer;
+font-weight:bold;
+}
+
+.features,
+.about,
+.stats,
+.contact{
+padding:80px 10%;
+text-align:center;
+}
+
+.features h2,
+.about h2,
+.stats h2,
+.contact h2{
+margin-bottom:30px;
+color:#00e5ff;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card,
+.stat-box{
+background:#111827;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,229,255,0.3);
+}
+
+.card:hover{
+transform:translateY(-10px);
+transition:.3s;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.counter{
+font-size:2rem;
+color:#00e5ff;
+}
+
+footer{
+background:#111;
+padding:20px;
+text-align:center;
+}
+
+#topBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+display:none;
+padding:12px;
+border:none;
+border-radius:50%;
+background:#00e5ff;
+cursor:pointer;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+.hero h1{
+font-size:2rem;
+}
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo-box">CYBORG-X</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <img src="cyborg.png" alt="CYBORG-X" class="hero-image">
+
+        <h1 id="typing"></h1>
+
+        <p>
+            Experience the future of Artificial Intelligence,
+            Cyber Security and Advanced Robotics.
+        </p>
+
+        <button class="btn" id="exploreBtn">
+            EXPLORE FUTURE
+        </button>
+
+    </div>
+
+</section>
+
+<section class="features" id="features">
+
+<h2>OUR FEATURES</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>AI Intelligence</h3>
+<p>Smart automation and machine learning solutions.</p>
+</div>
+
+<div class="card">
+<h3>Cyber Security</h3>
+<p>Advanced protection against cyber threats.</p>
+</div>
+
+<div class="card">
+<h3>Future Technology</h3>
+<p>Innovative technologies built for tomorrow.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2>ABOUT CYBORG-X</h2>
+
+<p>
+CYBORG-X is a futuristic technology platform focused on AI,
+Robotics and Human-Machine Integration.
+</p>
+
+</section>
+
+<section class="stats">
+
+<h2>OUR IMPACT</h2>
+
+<div class="stats-grid">
+
+<div class="stat-box">
+<h3 class="counter" data-target="10000">0</h3>
+<p>Users</p>
+</div>
+
+<div class="stat-box">
+<h3 class="counter" data-target="500">0</h3>
+<p>Projects</p>
+</div>
+
+<div class="stat-box">
+<h3 class="counter" data-target="99">0</h3>
+<p>Success Rate</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>GET CONNECTED</h2>
+
+<p>Join our futuristic community today.</p>
+
+<button class="btn">
+CONTACT US
+</button>
+
+</section>
+
+<footer>
+© 2026 CYBORG-X | Future Starts Here
+</footer>
+
+<button id="topBtn">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+<script>
+    // Typing Effect
+
+const text = "WELCOME TO CYBORG-X";
+let i = 0;
+
+function typing() {
+
+if(i < text.length){
+
+document.getElementById("typing").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typing,100);
+
+}
+
+}
+
+typing();
+
+
+// Explore Button
+
+document
+.getElementById("exploreBtn")
+.addEventListener("click",()=>{
+
+document
+.getElementById("features")
+.scrollIntoView({
+behavior:"smooth"
+});
+
+});
+
+
+// Counter Animation
+
+const counters =
+document.querySelectorAll(".counter");
+
+counters.forEach(counter=>{
+
+const updateCounter=()=>{
+
+const target=+counter.getAttribute("data-target");
+
+const count=+counter.innerText;
+
+const increment=target/100;
+
+if(count<target){
+
+counter.innerText=
+Math.ceil(count+increment);
+
+setTimeout(updateCounter,20);
+
+}else{
+
+counter.innerText=target;
+
+}
+
+};
+
+updateCounter();
+
+});
+
+
+// Back To Top Button
+
+const topBtn =
+document.getElementById("topBtn");
+
+window.onscroll = function(){
+
+if(document.body.scrollTop > 300 ||
+document.documentElement.scrollTop > 300){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+};
+
+topBtn.onclick = function(){
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+};
+</script>
+
+</html>
